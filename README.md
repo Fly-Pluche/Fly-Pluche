@@ -50,25 +50,23 @@
 <details>
 <summary>🌙 GitHub Stats · Did I actually sleep?</summary>
 
-![GitHub activity snapshot for December 15, 2026. Peak commit hour 09:00 UTC+8.](./after-hours-stats.svg)
+<p align="center">
+  <img width="700" alt="Contributions over the past year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Fly-Pluche&amp;theme=tokyonight&amp;bg_color=151B34&amp;border_color=151B34&amp;title_color=FFE6BF&amp;text_color=B8C5E2&amp;icon_color=FFB980&amp;chart_color=A79BEF">
+</p>
 
-<details>
-<summary>Live charts &amp; visitor counter</summary>
+<p align="center">
+  <img width="340" alt="Commits by hour in UTC+8" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Fly-Pluche&amp;theme=tokyonight&amp;bg_color=151B34&amp;border_color=151B34&amp;title_color=FFE6BF&amp;text_color=B8C5E2&amp;icon_color=FFB980&amp;chart_color=A79BEF&amp;utcOffset=8">&nbsp;&nbsp;&nbsp;&nbsp;<img width="340" alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Fly-Pluche&amp;theme=tokyonight&amp;bg_color=151B34&amp;border_color=151B34&amp;title_color=FFE6BF&amp;text_color=B8C5E2&amp;icon_color=FFB980&amp;chart_color=A79BEF">
+</p>
 
-<div align="center">
+<p align="center">
+  <img width="700" alt="GitHub contribution streak" src="https://github-readme-streak-stats.herokuapp.com?user=Fly-Pluche&amp;hide_border=true&amp;background=151B34&amp;stroke=3B4261&amp;ring=A79BEF&amp;fire=FFB780&amp;currStreakNum=FFD6AC&amp;sideNums=FFE6BF&amp;currStreakLabel=FFE6BF&amp;sideLabels=FFE6BF&amp;dates=B8C5E2&amp;card_width=700&amp;card_height=182&amp;disable_animations=true&amp;border_radius=6cp: undefined/live-stats.png: No such file or directory">
+</p>
 
-<a align="middle" href="https://count.getloli.com"><img align="middle" src="https://count.getloli.com/get/@Fly-Pluche?theme=rule34"></a><br>
+<p align="center"><em>The streak is for coding. We don’t talk about the sleep schedule.</em></p>
 
-<img width="100%" alt="GitHub contribution history" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Fly-Pluche&theme=monokai">
+<p align="center"><a align="middle" href="https://count.getloli.com"><img width="176" alt="Visitors" src="https://count.getloli.com/get/@Fly-Pluche?theme=rule34"></a></p>
 
-<img width="49%" alt="Commits by hour in UTC+8" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Fly-Pluche&theme=monokai&utcOffset=8"> <img width="49%" alt="Languages by commit count" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Fly-Pluche&theme=monokai">
-
-<img width="75%" alt="GitHub contribution streak" src="https://github-readme-streak-stats.herokuapp.com?user=Fly-Pluche&theme=dracula">
-
-<em>The streak is for coding. We don’t talk about the sleep schedule.</em>
-
-</div>
-</details>
+<p align="center"><a href="./after-hours-stats.svg">View the December 2026 snapshot</a></p>
 
 </details>
 
