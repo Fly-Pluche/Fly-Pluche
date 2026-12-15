@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420">
+<title>After Hours · GitHub activity on 15 December 2026</title>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#191e3d"/><stop offset="1" stop-color="#10152b"/></linearGradient>
+<linearGradient id="area" x2="0" y2="1"><stop stop-color="#ada2ff" stop-opacity=".52"/><stop offset="1" stop-color="#9689fc" stop-opacity=".03"/></linearGradient></defs>
+<rect width="960" height="420" fill="url(#bg)" rx="16"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<g transform="translate(33 19)">
+<path d="M14 2A9 9 0 1 0 22 14A9 9 0 0 1 14 2Z" stroke="#ffbd87" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="68" y="37" fill="#fff0db" font-size="13" font-weight="700" text-anchor="start" letter-spacing="2.6">AFTER HOURS</text>
+<text x="925" y="37" fill="#aeb9dc" font-size="12" font-weight="600" text-anchor="end" letter-spacing="1.5">SNAPSHOT   /   15 DEC 2026</text>
+<g transform="translate(35 64)">
+<path d="M5 3v5a4 4 0 1 0 0 8v5M5 8a4 4 0 0 1 0 8M10 13c7 0 8-2 8-6M18 2a2.5 2.5 0 1 0 .01 0" stroke="#b3a5ff" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="68" y="81" fill="#aeb9dc" font-size="15" font-weight="500" text-anchor="start" letter-spacing="0">Contributions</text>
+<text x="35" y="121" fill="#fff0db" font-size="32" font-weight="700" text-anchor="start" letter-spacing="0">1,393</text>
+<g transform="translate(276 64)">
+<path d="M4 19V5q0-2 3-2h13v14H7q-3 0-3 2t3 2h13v-4M9 3v7l2.5-2 2.5 2V3" stroke="#b3a5ff" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="309" y="81" fill="#aeb9dc" font-size="15" font-weight="500" text-anchor="start" letter-spacing="0">Public repos</text>
+<text x="276" y="121" fill="#fff0db" font-size="32" font-weight="700" text-anchor="start" letter-spacing="0">25</text>
+<rect x="246" y="67" width="1" height="53" rx="0" fill="#373e60"/>
+<g transform="translate(505 64)">
+<path d="M13 2C14 10 4 10 5 16a7 7 0 0 0 14-1q0-4-2-6l-2 4Q17 6 13 2Z" stroke="#ffbd87" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="538" y="81" fill="#aeb9dc" font-size="15" font-weight="500" text-anchor="start" letter-spacing="0">Current streak</text>
+<text x="505" y="121" fill="#fff0db" font-size="32" font-weight="700" text-anchor="start" letter-spacing="0">12 days</text>
+<rect x="475" y="67" width="1" height="53" rx="0" fill="#373e60"/>
+<g transform="translate(734 64)">
+<path d="M6 3h12v5q0 7-6 7T6 8ZM6 5H2q0 6 5 6M18 5h4q0 6-5 6M12 15v5m-5 1h10" stroke="#b3a5ff" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="767" y="81" fill="#aeb9dc" font-size="15" font-weight="500" text-anchor="start" letter-spacing="0">Longest streak</text>
+<text x="734" y="121" fill="#fff0db" font-size="32" font-weight="700" text-anchor="start" letter-spacing="0">12 days</text>
+<rect x="704" y="67" width="1" height="53" rx="0" fill="#373e60"/>
+<path d="M35 144H925 M480 165V292 M35 309H925" stroke="#333957" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="35" y="178" fill="#eeeefd" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0">Contributions</text>
+<text x="449" y="178" fill="#aeb9dc" font-size="13" font-weight="400" text-anchor="end" letter-spacing="0">Past year</text>
+<text x="510" y="178" fill="#eeeefd" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0">Commits by hour</text>
+<text x="925" y="178" fill="#aeb9dc" font-size="13" font-weight="400" text-anchor="end" letter-spacing="0">UTC+8</text>
+<rect x="35" y="208" width="414" height="1" rx="0" fill="#2a3150"/>
+<rect x="510" y="208" width="414" height="1" rx="0" fill="#2a3150"/>
+<rect x="35" y="237" width="414" height="1" rx="0" fill="#2a3150"/>
+<rect x="510" y="237" width="414" height="1" rx="0" fill="#2a3150"/>
+<rect x="35" y="266" width="414" height="1" rx="0" fill="#2a3150"/>
+<rect x="510" y="266" width="414" height="1" rx="0" fill="#2a3150"/>
+<path d="M35.0 265.1 L70.2 265.4 L105.3 266.0 L137.1 252.7 L172.2 261.2 L206.3 264.7 L241.4 265.6 L275.5 265.6 L310.6 266.0 L345.8 259.6 L379.8 197.3 L415.0 259.9 L449.0 234.7V266H35Z" fill="url(#area)"/>
+<path d="M35.0 265.1 L70.2 265.4 L105.3 266.0 L137.1 252.7 L172.2 261.2 L206.3 264.7 L241.4 265.6 L275.5 265.6 L310.6 266.0 L345.8 259.6 L379.8 197.3 L415.0 259.9 L449.0 234.7" stroke="#b3a5ff" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="35.0" cy="265.1" r="3.2" fill="#b3a5ff"/>
+<circle cx="70.2" cy="265.4" r="3.2" fill="#b3a5ff"/>
+<circle cx="105.3" cy="266.0" r="3.2" fill="#b3a5ff"/>
+<circle cx="137.1" cy="252.7" r="3.2" fill="#b3a5ff"/>
+<circle cx="172.2" cy="261.2" r="3.2" fill="#b3a5ff"/>
+<circle cx="206.3" cy="264.7" r="3.2" fill="#b3a5ff"/>
+<circle cx="241.4" cy="265.6" r="3.2" fill="#b3a5ff"/>
+<circle cx="275.5" cy="265.6" r="3.2" fill="#b3a5ff"/>
+<circle cx="310.6" cy="266.0" r="3.2" fill="#b3a5ff"/>
+<circle cx="345.8" cy="259.6" r="3.2" fill="#b3a5ff"/>
+<circle cx="379.8" cy="197.3" r="3.2" fill="#b3a5ff"/>
+<circle cx="415.0" cy="259.9" r="3.2" fill="#b3a5ff"/>
+<circle cx="449.0" cy="234.7" r="3.2" fill="#b3a5ff"/>
+<text x="395" y="210" fill="#fff0db" font-size="12" font-weight="600" text-anchor="start" letter-spacing="0">373</text>
+<text x="689" y="207" fill="#ffbd87" font-size="12" font-weight="600" text-anchor="start" letter-spacing="0">09:00</text>
+<rect x="510.0" y="245.5" width="12" height="20.5" rx="2" fill="#938ad5"/>
+<rect x="527.44" y="257.8" width="12" height="8.2" rx="2" fill="#938ad5"/>
+<rect x="544.88" y="253.7" width="12" height="12.299999999999999" rx="2" fill="#938ad5"/>
+<rect x="562.32" y="253.7" width="12" height="12.299999999999999" rx="2" fill="#938ad5"/>
+<rect x="597.2" y="225.0" width="12" height="41.0" rx="2" fill="#938ad5"/>
+<rect x="614.64" y="233.2" width="12" height="32.8" rx="2" fill="#938ad5"/>
+<rect x="632.08" y="233.2" width="12" height="32.8" rx="2" fill="#938ad5"/>
+<rect x="649.52" y="233.2" width="12" height="32.8" rx="2" fill="#938ad5"/>
+<rect x="666.96" y="196.3" width="12" height="69.69999999999999" rx="2" fill="#ffbd87"/>
+<rect x="684.4" y="245.5" width="12" height="20.5" rx="2" fill="#938ad5"/>
+<rect x="701.84" y="229.1" width="12" height="36.9" rx="2" fill="#938ad5"/>
+<rect x="719.28" y="245.5" width="12" height="20.5" rx="2" fill="#938ad5"/>
+<rect x="754.1600000000001" y="229.1" width="12" height="36.9" rx="2" fill="#938ad5"/>
+<rect x="771.6" y="245.5" width="12" height="20.5" rx="2" fill="#938ad5"/>
+<rect x="789.04" y="261.9" width="12" height="4.1" rx="2" fill="#938ad5"/>
+<rect x="806.48" y="257.8" width="12" height="8.2" rx="2" fill="#938ad5"/>
+<rect x="823.9200000000001" y="253.7" width="12" height="12.299999999999999" rx="2" fill="#938ad5"/>
+<rect x="841.36" y="261.9" width="12" height="4.1" rx="2" fill="#938ad5"/>
+<rect x="858.8" y="261.9" width="12" height="4.1" rx="2" fill="#938ad5"/>
+<rect x="893.6800000000001" y="249.6" width="12" height="16.4" rx="2" fill="#938ad5"/>
+<rect x="911.12" y="249.6" width="12" height="16.4" rx="2" fill="#938ad5"/>
+<text x="35.0" y="289" fill="#aeb9dc" font-size="12" font-weight="400" text-anchor="start" letter-spacing="0">Dec ’25</text>
+<text x="138.5" y="289" fill="#aeb9dc" font-size="12" font-weight="400" text-anchor="middle" letter-spacing="0">Mar</text>
+<text x="242.0" y="289" fill="#aeb9dc" font-size="12" font-weight="400" text-anchor="middle" letter-spacing="0">Jun</text>
+<text x="345.5" y="289" fill="#aeb9dc" font-size="12" font-weight="400" text-anchor="middle" letter-spacing="0">Sep</text>
+<text x="449.0" y="289" fill="#aeb9dc" font-size="12" font-weight="400" text-anchor="end" letter-spacing="0">Dec ’26</text>
+<text x="510.0" y="289" fill="#aeb9dc" font-size="12" font-weight="400" text-anchor="start" letter-spacing="0">00</text>
+<text x="613.5" y="289" fill="#aeb9dc" font-size="12" font-weight="400" text-anchor="middle" letter-spacing="0">06</text>
+<text x="717.0" y="289" fill="#aeb9dc" font-size="12" font-weight="400" text-anchor="middle" letter-spacing="0">12</text>
+<text x="820.5" y="289" fill="#aeb9dc" font-size="12" font-weight="400" text-anchor="middle" letter-spacing="0">18</text>
+<text x="924.0" y="289" fill="#aeb9dc" font-size="12" font-weight="400" text-anchor="end" letter-spacing="0">23</text>
+<text x="35" y="343" fill="#eeeefd" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0">Languages by commit</text>
+<rect x="35" y="360" width="349.8" height="9" rx="3" fill="#ffbd87"/>
+<rect x="35" y="387" width="9" height="9" rx="3" fill="#ffbd87"/>
+<text x="51" y="396" fill="#eeeefd" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">JavaScript</text>
+<text x="188" y="396" fill="#aeb9dc" font-size="14" font-weight="400" text-anchor="end" letter-spacing="0">39.7%</text>
+<rect x="386.8" y="360" width="251.3" height="9" rx="3" fill="#b3a5ff"/>
+<rect x="238" y="387" width="9" height="9" rx="3" fill="#b3a5ff"/>
+<text x="254" y="396" fill="#eeeefd" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">Python</text>
+<text x="358" y="396" fill="#aeb9dc" font-size="14" font-weight="400" text-anchor="end" letter-spacing="0">28.5%</text>
+<rect x="640.1" y="360" width="128.1" height="9" rx="3" fill="#82c9c5"/>
+<rect x="407" y="387" width="9" height="9" rx="3" fill="#82c9c5"/>
+<text x="423" y="396" fill="#eeeefd" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">Jupyter Notebook</text>
+<text x="612" y="396" fill="#aeb9dc" font-size="14" font-weight="400" text-anchor="end" letter-spacing="0">14.5%</text>
+<rect x="770.3" y="360" width="93.6" height="9" rx="3" fill="#ec91af"/>
+<rect x="663" y="387" width="9" height="9" rx="3" fill="#ec91af"/>
+<text x="679" y="396" fill="#eeeefd" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">HTML</text>
+<text x="774" y="396" fill="#aeb9dc" font-size="14" font-weight="400" text-anchor="end" letter-spacing="0">10.6%</text>
+<rect x="865.9" y="360" width="59.1" height="9" rx="3" fill="#819cd8"/>
+<rect x="819" y="387" width="9" height="9" rx="3" fill="#819cd8"/>
+<text x="835" y="396" fill="#eeeefd" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">C++</text>
+<text x="925" y="396" fill="#aeb9dc" font-size="14" font-weight="400" text-anchor="end" letter-spacing="0">6.7%</text>
+</g></svg>
