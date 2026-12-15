@@ -47,8 +47,10 @@
 
 ![A sleeping cat overlooking 24 weeks of GitHub activity, June 28 to December 12, 2026](./after-hours.svg)
 
+![GitHub activity snapshot · December 15, 2026](./after-hours-stats.svg)
+
 <details>
-<summary>🌙 GitHub Stats · Did I actually sleep?</summary>
+<summary>🌙 Live GitHub Stats · Did I actually sleep?</summary>
 
 <p align="center">
   <img width="700" alt="Contributions over the past year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Fly-Pluche&amp;theme=tokyonight&amp;bg_color=151B34&amp;border_color=151B34&amp;title_color=FFE6BF&amp;text_color=B8C5E2&amp;icon_color=FFB980&amp;chart_color=A79BEF">
@@ -65,8 +67,6 @@
 <p align="center"><em>The streak is for coding. We don’t talk about the sleep schedule.</em></p>
 
 <p align="center"><a align="middle" href="https://count.getloli.com"><img width="176" alt="Visitors" src="https://count.getloli.com/get/@Fly-Pluche?theme=rule34"></a></p>
-
-<p align="center"><a href="./after-hours-stats.svg">View the December 2026 snapshot</a></p>
 
 </details>
 
