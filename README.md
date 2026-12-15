@@ -59,7 +59,7 @@
 </p>
 
 <p align="center">
-  <img width="700" alt="GitHub contribution streak" src="https://github-readme-streak-stats.herokuapp.com?user=Fly-Pluche&amp;hide_border=true&amp;background=151B34&amp;stroke=3B4261&amp;ring=A79BEF&amp;fire=FFB780&amp;currStreakNum=FFD6AC&amp;sideNums=FFE6BF&amp;currStreakLabel=FFE6BF&amp;sideLabels=FFE6BF&amp;dates=B8C5E2&amp;card_width=700&amp;card_height=182&amp;disable_animations=true&amp;border_radius=6cp: undefined/live-stats.png: No such file or directory">
+  <img width="700" alt="GitHub contribution streak" src="https://github-readme-streak-stats.herokuapp.com?user=Fly-Pluche&amp;hide_border=true&amp;background=151B34&amp;stroke=3B4261&amp;ring=A79BEF&amp;fire=FFB780&amp;currStreakNum=FFD6AC&amp;sideNums=FFE6BF&amp;currStreakLabel=FFE6BF&amp;sideLabels=FFE6BF&amp;dates=B8C5E2&amp;card_width=700&amp;card_height=182&amp;disable_animations=true&amp;border_radius=6">
 </p>
 
 <p align="center"><em>The streak is for coding. We don’t talk about the sleep schedule.</em></p>
