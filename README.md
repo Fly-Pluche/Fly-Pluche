@@ -43,27 +43,27 @@
 - :email: [gmail@Fly-Pluche](mailto:plypluche@gmail.com)
 - :penguin: [qq@Fly-Pluche](mailto:527212878@qq.com)
 
-### 🌈 GitHub Stats
+### 🌙 After Hours
+
+![A sleeping cat overlooking 24 weeks of GitHub activity, June 28 to December 12, 2026](./after-hours.svg)
+
+<details>
+<summary>🌈 GitHub Stats · Did I actually sleep?</summary>
 
 <div align="center">
 
 <a align="middle" href="https://count.getloli.com"><img align="middle" src="https://count.getloli.com/get/@Fly-Pluche?theme=rule34"></a><br>
 
-<em>Every green square is a nap I postponed.</em>
-
 <img width="100%" alt="GitHub contribution history" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Fly-Pluche&theme=monokai">
+
 <img width="49%" alt="Commits by hour in UTC+8" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Fly-Pluche&theme=monokai&utcOffset=8"> <img width="49%" alt="Languages by commit count" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Fly-Pluche&theme=monokai">
 
-<details>
-<summary>😴 Is the sleep reward working?</summary>
-
-<br>
 <img width="75%" alt="GitHub contribution streak" src="https://github-readme-streak-stats.herokuapp.com?user=Fly-Pluche&theme=dracula">
 
 <em>The streak is for coding. We don’t talk about the sleep schedule.</em>
 
-</details>
 </div>
+</details>
 
 <!--
 **xihuanxiaorang/xihuanxiaorang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
