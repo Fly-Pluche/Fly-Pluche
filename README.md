@@ -48,7 +48,12 @@
 ![A sleeping cat overlooking 24 weeks of GitHub activity, June 28 to December 12, 2026](./after-hours.svg)
 
 <details>
-<summary>🌈 GitHub Stats · Did I actually sleep?</summary>
+<summary>🌙 GitHub Stats · Did I actually sleep?</summary>
+
+![GitHub activity snapshot for December 15, 2026. Peak commit hour 09:00 UTC+8.](./after-hours-stats.svg)
+
+<details>
+<summary>Live charts &amp; visitor counter</summary>
 
 <div align="center">
 
@@ -63,6 +68,8 @@
 <em>The streak is for coding. We don’t talk about the sleep schedule.</em>
 
 </div>
+</details>
+
 </details>
 
 <!--
